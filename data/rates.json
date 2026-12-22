@@ -1,22 +1,22 @@
 {
   "sample": false,
   "source": "IBJA",
-  "session": "PM",
-  "carriedFrom": null,
-  "date": "2026-12-22",
-  "updatedAt": "2026-12-22T15:02:35Z",
+  "session": "carried",
+  "carriedFrom": "2026-12-22",
+  "date": "2026-12-23",
+  "updatedAt": "2026-12-22T19:39:07Z",
   "national": {
     "24K": {
       "g": 12364,
-      "chg": -125
+      "chg": 0
     },
     "22K": {
       "g": 11326,
-      "chg": -114
+      "chg": 0
     },
     "18K": {
       "g": 9273,
-      "chg": -94
+      "chg": 0
     }
   },
   "silverPerKg": 143680,
@@ -26,20 +26,20 @@
       "label": "IBJA benchmark",
       "note": "999 purity, excl. GST",
       "g24": 12364,
-      "at": "2026-12-22T15:02:35Z"
+      "at": "2026-12-22T19:39:07Z"
     }
   },
   "drivers": [
     {
       "label": "IBJA move",
       "short": "IBJA",
-      "v": -125
+      "v": 0
     }
   ],
   "editorNote": {
-    "text": "IBJA closing rate. 24K gold is down ₹125 per gram from the previous trading day.",
+    "text": "Today's IBJA rate is published after 12:30 PM. Until then this is the last IBJA rate, from Tuesday, 22 December.",
     "by": "Daily Gold Rate India",
-    "at": "2026-12-22T15:02:35Z"
+    "at": "2026-12-22T19:39:07Z"
   },
   "watch": [
     {
@@ -251,90 +251,90 @@
       "22K": 11326,
       "18K": 9273,
       "local": false,
-      "at": "2026-12-22T15:02:35Z",
-      "chg24": -125,
-      "chg22": -114
+      "at": "2026-12-22T19:39:07Z",
+      "chg24": 0,
+      "chg22": 0
     },
     "mumbai": {
       "24K": 12364,
       "22K": 11326,
       "18K": 9273,
       "local": false,
-      "at": "2026-12-22T15:02:35Z",
-      "chg24": -125,
-      "chg22": -114
+      "at": "2026-12-22T19:39:07Z",
+      "chg24": 0,
+      "chg22": 0
     },
     "delhi": {
       "24K": 12364,
       "22K": 11326,
       "18K": 9273,
       "local": false,
-      "at": "2026-12-22T15:02:35Z",
-      "chg24": -125,
-      "chg22": -114
+      "at": "2026-12-22T19:39:07Z",
+      "chg24": 0,
+      "chg22": 0
     },
     "kolkata": {
       "24K": 12364,
       "22K": 11326,
       "18K": 9273,
       "local": false,
-      "at": "2026-12-22T15:02:35Z",
-      "chg24": -125,
-      "chg22": -114
+      "at": "2026-12-22T19:39:07Z",
+      "chg24": 0,
+      "chg22": 0
     },
     "bengaluru": {
       "24K": 12364,
       "22K": 11326,
       "18K": 9273,
       "local": false,
-      "at": "2026-12-22T15:02:35Z",
-      "chg24": -125,
-      "chg22": -114
+      "at": "2026-12-22T19:39:07Z",
+      "chg24": 0,
+      "chg22": 0
     },
     "hyderabad": {
       "24K": 12364,
       "22K": 11326,
       "18K": 9273,
       "local": false,
-      "at": "2026-12-22T15:02:35Z",
-      "chg24": -125,
-      "chg22": -114
+      "at": "2026-12-22T19:39:07Z",
+      "chg24": 0,
+      "chg22": 0
     },
     "kerala": {
       "24K": 12364,
       "22K": 11326,
       "18K": 9273,
       "local": false,
-      "at": "2026-12-22T15:02:35Z",
-      "chg24": -125,
-      "chg22": -114
+      "at": "2026-12-22T19:39:07Z",
+      "chg24": 0,
+      "chg22": 0
     },
     "pune": {
       "24K": 12364,
       "22K": 11326,
       "18K": 9273,
       "local": false,
-      "at": "2026-12-22T15:02:35Z",
-      "chg24": -125,
-      "chg22": -114
+      "at": "2026-12-22T19:39:07Z",
+      "chg24": 0,
+      "chg22": 0
     },
     "ahmedabad": {
       "24K": 12364,
       "22K": 11326,
       "18K": 9273,
       "local": false,
-      "at": "2026-12-22T15:02:35Z",
-      "chg24": -125,
-      "chg22": -114
+      "at": "2026-12-22T19:39:07Z",
+      "chg24": 0,
+      "chg22": 0
     },
     "vadodara": {
       "24K": 12364,
       "22K": 11326,
       "18K": 9273,
       "local": false,
-      "at": "2026-12-22T15:02:35Z",
-      "chg24": -125,
-      "chg22": -114
+      "at": "2026-12-22T19:39:07Z",
+      "chg24": 0,
+      "chg22": 0
     }
   }
 }
